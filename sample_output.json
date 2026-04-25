@@ -1,0 +1,103 @@
+{
+  "generated_at": "2025-04-13T14:22:01.445821",
+  "executive_summary": "Mission Ares Pathfinder I represents humanity's most ambitious undertaking — a 900-day crewed expedition to Mars leveraging ISRU propellant production to enable a sustainable return trajectory. With a success probability of 74% and a Conditional Go status, the mission demands rigorous crew health protocols and redundant life support systems before final launch authorization.",
+  "mission_profile": {
+    "mission_name": "Ares Pathfinder I",
+    "destination": "Mars",
+    "mission_type": "crewed",
+    "duration_days": 900,
+    "delta_v_budget_km_s": 12.4,
+    "crew_size": 6,
+    "launch_window_year": 2037,
+    "phases": [
+      {
+        "name": "Earth Launch & LEO Assembly",
+        "duration_days": 14,
+        "description": "Launch crew and cargo modules separately, assemble in low Earth orbit using the Gateway station as staging point."
+      },
+      {
+        "name": "Trans-Mars Injection",
+        "duration_days": 7,
+        "description": "Nuclear thermal propulsion burn to escape Earth orbit and enter Hohmann transfer trajectory to Mars."
+      },
+      {
+        "name": "Mars Transit",
+        "duration_days": 210,
+        "description": "7-month cruise phase with crew health monitoring, radiation shielding protocols, and continuous ISRU equipment checks."
+      },
+      {
+        "name": "Mars Orbit Insertion & Landing",
+        "duration_days": 12,
+        "description": "Aerobraking into Mars orbit, site verification, and crew descent via lander to pre-deployed surface base."
+      },
+      {
+        "name": "Mars Surface Operations",
+        "duration_days": 450,
+        "description": "Extended surface stay including geological surveys, ISRU propellant production, and construction of permanent habitat modules."
+      },
+      {
+        "name": "Trans-Earth Injection",
+        "duration_days": 7,
+        "description": "Ascent from Mars surface using ISRU-produced propellant, rendezvous with transit vehicle, and departure burn."
+      },
+      {
+        "name": "Earth Return Transit",
+        "duration_days": 190,
+        "description": "Return cruise with reduced crew activity, medical monitoring, and re-entry vehicle preparation."
+      },
+      {
+        "name": "Earth Re-entry & Recovery",
+        "duration_days": 10,
+        "description": "Atmospheric re-entry, splashdown, crew medical evaluation, and sample quarantine."
+      }
+    ],
+    "technologies_required": [
+      "Nuclear Thermal Propulsion (NTP)",
+      "In-Situ Resource Utilization (ISRU) — CO2/H2O electrolysis",
+      "Closed-Loop Life Support System (ECLSS)",
+      "Heavy-lift launch vehicle (>130t to LEO)",
+      "Inflatable habitat modules",
+      "Radiation storm shelter",
+      "Autonomous medical diagnostic system",
+      "Mars EDL (Entry, Descent, Landing) — 40t class",
+      "Solar electric propulsion for cargo pre-deployment"
+    ],
+    "primary_objectives": [
+      "Validate ISRU propellant production at scale for return trip viability",
+      "Conduct geological surveys in Hellas Planitia basin for biosignature search",
+      "Test closed-loop life support for 18+ months",
+      "Demonstrate crew psychological health protocols for deep space isolation",
+      "Deploy permanent infrastructure for follow-on missions"
+    ],
+    "mission_description": "Ares Pathfinder I is a landmark 900-day human expedition to Mars, combining a 450-day surface stay with in-situ propellant production to eliminate Earth-dependency for the return journey. The six-person crew will conduct extensive geological research while building the foundational infrastructure for a permanent Mars presence. This mission serves as the critical validation step before any sustained human habitation program."
+  },
+  "risk_assessment": {
+    "mission_name": "Ares Pathfinder I",
+    "overall_risk_level": "High",
+    "top_risks": [
+      {
+        "risk_name": "Galactic cosmic ray & solar particle radiation",
+        "likelihood": 4,
+        "impact": 5,
+        "mitigation": "Deploy polyethylene storm shelter with 30 g/cm² shielding; real-time space weather monitoring with 48h advance warning; crew rotation into shelter during SPE events."
+      },
+      {
+        "risk_name": "ISRU system failure — propellant shortfall",
+        "likelihood": 3,
+        "impact": 5,
+        "mitigation": "Pre-deploy 2× redundant ISRU plants 26 months before crew arrival; maintain 40% propellant reserve margin; define abort-to-orbit contingency with Earth rescue mission option."
+      },
+      {
+        "risk_name": "Crew psychological breakdown — isolation & confinement",
+        "likelihood": 3,
+        "impact": 4,
+        "mitigation": "Crew selection with extreme-environment psychology screening; scheduled Earth communication windows; on-board AI companion system; task rotation protocol to prevent monotony."
+      }
+    ],
+    "radiation_risk": "Severe",
+    "success_probability": 74,
+    "go_no_go": "Conditional Go",
+    "go_no_go_justification": "Mission proceeds contingent on successful ISRU pre-deployment verification and completion of long-duration analog studies (18+ months in isolation habitat).",
+    "estimated_cost_billion_usd": 180.0
+  }
+}
